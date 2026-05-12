@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushi Universe — Bakers &amp; Cakes, Uppal Hyderabad</title>
+<meta name="description" content="Fresh-baked happiness in Uppal, Hyderabad. Cakes, biscuits, sweets, burgers, pastries &amp; dry fruits — handcrafted every single day. Order via WhatsApp.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Kushi Universe — Bakers &amp; Cakes, Uppal Hyderabad">
+<meta property="og:description" content="Fresh-baked happiness in Uppal, Hyderabad. Cakes, biscuits, sweets, burgers, pastries &amp; dry fruits — handcrafted every single day.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C9972A;--gold-light:#E8B84B;--dark:#1a0f05;--brown:#2d1a08;--brown-mid:#3a2210;--cream:#faf6ee;--cream-dark:#f0e8d8;--text-dark:#1a1108;--text-mid:#5a3e1b;--wa:#25D366;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden;}
+
+nav{position:fixed;top:0;width:100%;z-index:1000;background:var(--brown);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;box-shadow:0 2px 20px rgba(0,0,0,0.3);}
+.nc{width:40px;height:40px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--dark);}
+.nl a{text-decoration:none;}
+.nb{font-family:'Cormorant Garamond',serif;font-size:20px;color:white;}
+.nb span{color:var(--gold-light);}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.nav-links{display:none;gap:28px;list-style:none;}
+.nav-links a{color:rgba(255,255,255,0.75);text-decoration:none;font-size:12px;letter-spacing:.1em;text-transform:uppercase;}
+.nav-links a:hover{color:var(--gold-light);}
+.nav-order-pill{background:var(--gold)!important;color:var(--dark)!important;padding:8px 18px!important;border-radius:50px!important;font-weight:500!important;}
+.hbg{display:flex;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;}
+.hbg span{width:22px;height:2px;background:white;display:block;border-radius:2px;}
+.mob{display:none;position:fixed;top:64px;left:0;right:0;background:var(--brown);z-index:999;flex-direction:column;padding:20px 6%;border-top:1px solid rgba(255,255,255,.08);}
+.mob.open{display:flex;}
+.mob a{color:rgba(255,255,255,.85);text-decoration:none;font-size:17px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.07);}
+
+.waf{position:fixed;bottom:24px;right:20px;z-index:999;background:var(--wa);color:white;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:26px;box-shadow:0 4px 20px rgba(37,211,102,.45);transition:transform .3s;}
+.waf:hover{transform:scale(1.1);}
+
+.hero{min-height:100vh;background:var(--dark);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:80px 6% 80px;}
+.hbg2{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1400&q=80') center/cover no-repeat;opacity:.22;}
+.hov{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,8,0,.97) 0%,rgba(20,8,0,.6) 45%,rgba(20,8,0,.2) 100%);}
+.htag{position:relative;z-index:2;font-size:11px;letter-spacing:.22em;color:var(--gold-light);text-transform:uppercase;margin-bottom:18px;}
+.htitle{position:relative;z-index:2;font-family:'Cormorant Garamond',serif;font-size:clamp(52px,13vw,96px);font-weight:300;line-height:.92;color:white;}
+.htitle em{display:block;color:var(--gold-light);font-style:italic;}
+.hdesc{position:relative;z-index:2;margin-top:24px;font-size:15px;color:rgba(255,255,255,.65);line-height:1.78;max-width:480px;}
+.hstats{position:relative;z-index:2;margin-top:40px;display:flex;flex-wrap:wrap;}
+.hstat{border-left:2px solid var(--gold);padding:4px 28px 4px 16px;}
+.hstat-n{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--gold-light);font-weight:300;line-height:1;}
+.hstat-l{font-size:11px;color:rgba(255,255,255,.5);margin-top:4px;}
+.hcta{position:relative;z-index:2;margin-top:40px;display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--dark);padding:16px 36px;border-radius:50px;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.06em;width:fit-content;transition:all .3s;}
+.hcta:hover{background:var(--gold-light);transform:translateY(-2px);}
+
+section{padding:80px 6%;}
+.sl{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:block;}
+.st{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,7vw,58px);font-weight:300;line-height:1.05;}
+.ss{font-size:15px;color:var(--text-mid);line-height:1.75;margin-top:16px;max-width:580px;}
+
+.msec{background:var(--cream);}
+.mgrid{display:flex;flex-direction:column;gap:14px;margin-top:48px;}
+.mcard{border-radius:20px;overflow:hidden;position:relative;height:290px;display:block;text-decoration:none;transition:transform .35s;}
+.mcard:hover{transform:scale(1.01);}
+.mcard img{width:100%;height:100%;object-fit:cover;display:block;}
+.mov{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,5,0,.9) 0%,rgba(0,0,0,.05) 65%);}
+.mbody{position:absolute;bottom:0;left:0;right:0;padding:28px;}
+.mcat{font-size:10px;letter-spacing:.22em;color:var(--gold-light);text-transform:uppercase;margin-bottom:10px;}
+.mtitle{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:300;color:white;line-height:1;}
+.msub{font-size:13px;color:rgba(255,255,255,.65);margin-top:8px;}
+.mlink{font-size:12px;color:rgba(255,255,255,.5);letter-spacing:.1em;margin-top:12px;display:block;}
+.vmb{display:block;text-align:center;margin-top:32px;background:var(--brown);color:white;padding:18px;border-radius:50px;text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;}
+
+.isec{background:var(--cream-dark);}
+.ilist{margin-top:48px;}
+.irow{display:flex;justify-content:space-between;align-items:flex-start;padding:20px 0;border-bottom:1px solid rgba(90,62,27,.12);}
+.irow:first-child{border-top:1px solid rgba(90,62,27,.12);}
+.iname{font-family:'Cormorant Garamond',serif;font-size:22px;}
+.idesc{font-size:13px;color:var(--text-mid);margin-top:4px;line-height:1.5;}
+.iright{text-align:right;margin-left:20px;flex-shrink:0;}
+.iprice{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);display:block;}
+.iord{font-size:11px;color:rgba(90,62,27,.45);margin-top:4px;}
+.sh2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,5vw,44px);font-weight:300;margin-top:56px;margin-bottom:0;color:var(--text-dark);}
+
+.cban{background:var(--brown);border-radius:20px;padding:48px 28px;text-align:center;margin-top:48px;}
+.cban-l{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-light);margin-bottom:16px;display:block;}
+.cban-t{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,7vw,48px);font-weight:300;color:white;line-height:1.2;margin-bottom:28px;}
+.cban-b{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--dark);padding:16px 32px;border-radius:50px;text-decoration:none;font-size:14px;font-weight:500;}
+.cban-b:hover{background:var(--gold-light);}
+
+.asec{background:var(--brown);}
+.asec .st{color:white;}
+.aimg{width:100%;height:320px;object-fit:cover;border-radius:20px;display:block;margin-top:40px;}
+.astory{margin-top:40px;font-size:15px;color:rgba(255,255,255,.78);line-height:1.85;}
+.astory strong{color:var(--gold-light);font-weight:400;}
+
+.wsec{background:var(--cream);}
+.wgrid{display:flex;flex-direction:column;gap:14px;margin-top:48px;}
+.wcard{background:white;border-radius:16px;padding:28px;}
+.wcard.dk{background:var(--brown-mid);}
+.wicon{width:54px;height:54px;border-radius:14px;background:rgba(201,151,42,.1);display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:24px;}
+.wcard.dk .wicon{background:rgba(255,255,255,.08);}
+.wt{font-family:'Cormorant Garamond',serif;font-size:21px;color:var(--text-dark);margin-bottom:8px;}
+.wcard.dk .wt{color:white;}
+.wtext{font-size:14px;color:var(--text-mid);line-height:1.65;}
+.wcard.dk .wtext{color:rgba(255,255,255,.6);}
+
+.rsec{background:var(--brown);}
+.rsec .st{color:white;}
+.rbox{background:rgba(255,255,255,.08);border:1px solid rgba(201,151,42,.25);border-radius:16px;padding:24px;margin-top:32px;display:flex;align-items:center;gap:20px;}
+.rnum{font-family:'Cormorant Garamond',serif;font-size:52px;color:var(--gold-light);font-weight:300;line-height:1;}
+.rstars{color:var(--gold);font-size:20px;letter-spacing:2px;display:block;}
+.rsub{font-size:13px;color:rgba(255,255,255,.6);margin-top:6px;}
+.rgrid{display:flex;flex-direction:column;gap:14px;margin-top:20px;}
+.rcard{background:rgba(255,255,255,.07);border:1px solid rgba(201,151,42,.15);border-radius:16px;padding:28px;}
+.rcard.ft{border-color:var(--gold);}
+.rq{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold-light);margin-bottom:14px;}
+.rtext{font-size:15px;color:rgba(255,255,255,.85);line-height:1.7;}
+.rfooter{margin-top:18px;display:flex;justify-content:space-between;align-items:flex-end;}
+.rname{font-family:'Cormorant Garamond',serif;font-size:18px;color:white;}
+.rrole{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:3px;}
+.rstars2{color:var(--gold);font-size:14px;}
+
+.csec{background:var(--cream);}
+.cilist{display:flex;flex-direction:column;gap:0;margin-top:40px;}
+.ciitem{display:flex;align-items:flex-start;gap:16px;padding:20px 0;border-bottom:1px solid rgba(90,62,27,.1);}
+.ciitem:first-child{border-top:1px solid rgba(90,62,27,.1);}
+.ciiw{width:52px;height:52px;border-radius:14px;background:rgba(201,151,42,.1);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+.cil{font-size:14px;font-weight:500;color:var(--text-dark);margin-bottom:4px;}
+.civ{font-size:14px;color:var(--text-mid);line-height:1.5;}
+.cbtns{display:flex;flex-direction:column;gap:14px;margin-top:28px;}
+.bwa{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:white;padding:16px;border-radius:50px;text-decoration:none;font-size:14px;font-weight:500;}
+.bgm{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--brown);color:white;padding:16px;border-radius:50px;text-decoration:none;font-size:14px;font-weight:500;}
+
+.fsec{background:var(--cream-dark);}
+.cform{background:white;border-radius:20px;padding:32px 24px;margin-top:40px;}
+.fg{margin-bottom:20px;}
+.flbl{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--text-mid);margin-bottom:8px;display:block;font-weight:500;}
+.finp{width:100%;padding:14px 16px;border:1.5px solid rgba(90,62,27,.15);border-radius:12px;font-family:'Jost',sans-serif;font-size:14px;color:var(--text-dark);background:var(--cream);outline:none;transition:border .3s;}
+.finp:focus{border-color:var(--gold);}
+textarea.finp{resize:vertical;min-height:120px;}
+.fbtn{width:100%;background:var(--gold);color:var(--dark);border:none;padding:16px;border-radius:50px;font-family:'Jost',sans-serif;font-size:14px;font-weight:500;cursor:pointer;transition:all .3s;}
+.fbtn:hover:not(:disabled){background:var(--gold-light);}
+.fbtn:disabled{opacity:.7;cursor:not-allowed;}
+.form-msg{margin-top:14px;padding:14px 18px;border-radius:12px;font-size:14px;text-align:center;display:none;}
+.form-msg.success{background:#d4edda;color:#155724;display:block;}
+.form-msg.error{background:#f8d7da;color:#721c24;display:block;}
+
+footer{background:var(--dark);padding:56px 6% 32px;}
+.ftop{display:flex;flex-direction:column;gap:36px;}
+.flogo{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+.fcirc{width:40px;height:40px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--dark);}
+.fbrand{font-family:'Cormorant Garamond',serif;font-size:20px;color:white;}
+.fbrand span{color:var(--gold-light);}
+.fdesc{font-size:14px;color:rgba(255,255,255,.5);line-height:1.75;}
+.fwa{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:white;padding:12px 24px;border-radius:50px;text-decoration:none;font-size:13px;font-weight:500;margin-top:20px;}
+.fcl{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
+.flinks{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.flinks a{color:rgba(255,255,255,.65);text-decoration:none;font-size:15px;}
+.flinks a:hover{color:var(--gold-light);}
+.fci{display:flex;flex-direction:column;gap:10px;}
+.fci-item{display:flex;align-items:flex-start;gap:10px;color:rgba(255,255,255,.6);font-size:13px;line-height:1.5;}
+hr.fd{border:none;border-top:1px solid rgba(255,255,255,.07);margin:36px 0 24px;}
+.fbot{font-size:12px;color:rgba(255,255,255,.3);line-height:1.7;}
+.fbot strong{color:var(--gold-light);font-weight:400;}
+
+@media(min-width:768px){
+  .nav-links{display:flex;}
+  .hbg{display:none;}
+  .mgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .mcard:first-child{grid-column:1/-1;height:360px;}
+  .wgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .rgrid{display:grid;grid-template-columns:1fr 1fr;}
+  .ftop{display:grid;grid-template-columns:1.5fr 1fr 1fr;}
+  .cbtns{flex-direction:row;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home" class="nav-logo">
+    <div class="nc">K</div>
+    <span class="nb">Kushi <span>Universe</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="/order.html" class="nav-order-pill">Order Now</a></li>
+  </ul>
+  <button class="hbg" onclick="document.querySelector('.mob').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob">
+  <a href="#home" onclick="this.closest('.mob').classList.remove('open')">Home</a>
+  <a href="#menu" onclick="this.closest('.mob').classList.remove('open')">Menu</a>
+  <a href="#about" onclick="this.closest('.mob').classList.remove('open')">About</a>
+  <a href="#contact" onclick="this.closest('.mob').classList.remove('open')">Contact</a>
+  <a href="/order.html" style="color:var(--gold-light)!important;font-weight:500;">🎂 Order Now</a>
+</div>
+
+<a class="waf" href="https://wa.me/919876543210" target="_blank">💬</a>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hbg2"></div>
+  <div class="hov"></div>
+  <p class="htag">★ Hyderabad · Uppal · Since the First Sunrise ★</p>
+  <h1 class="htitle">Fresh Baked<br>Every Day<br><em>with love &amp; butter.</em></h1>
+  <p class="hdesc">Cakes, Biscuits &amp; Sweets You'll Love. Hand-crafted in our cozy Uppal bakery — every cake, biscuit and bite carries the warmth of fresh-from-the-oven joy.</p>
+  <div class="hstats">
+    <div class="hstat"><div class="hstat-n">4.0★</div><div class="hstat-l">58 happy reviews</div></div>
+    <div class="hstat"><div class="hstat-n">9AM–11PM</div><div class="hstat-l">Open every day</div></div>
+    <div class="hstat"><div class="hstat-n">₹1–₹200</div><div class="hstat-l">Affordable indulgence</div></div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:40px;">
+    <a href="/order.html" class="hcta" style="margin-top:0;">🎂 Order Now</a>
+    <a href="#menu" style="color:rgba(255,255,255,.65);font-size:14px;letter-spacing:.06em;text-decoration:none;transition:color .2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,.65)'">Explore Menu →</a>
+  </div>
+</section>
+
+<!-- MENU CATEGORIES -->
+<section class="msec" id="menu">
+  <span class="sl">Our Menu</span>
+  <h2 class="st">A bakery for every craving.</h2>
+  <p class="ss">From buttery biscuits to celebration cakes, hot bakery burgers to traditional sweets — taste the warmth of slow-baked perfection.</p>
+  <div class="mgrid">
+    <a href="#cakes" class="mcard">
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80" alt="Birthday Cakes">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 01</p><h3 class="mtitle">Birthday Cakes</h3><p class="msub">Customised celebration cakes</p><span class="mlink">View items →</span></div>
+    </a>
+    <a href="#cold-cakes" class="mcard">
+      <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&q=80" alt="Cold Cakes">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 02</p><h3 class="mtitle">Cold Cakes</h3><p class="msub">Chilled, creamy &amp; dreamy</p><span class="mlink">View items →</span></div>
+    </a>
+    <a href="#biscuits" class="mcard">
+      <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80" alt="Biscuits">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 03</p><h3 class="mtitle">Biscuits</h3><p class="msub">Signature Kaju favourites</p><span class="mlink">View items →</span></div>
+    </a>
+    <a href="#sweets" class="mcard">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Sweets">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 05</p><h3 class="mtitle">Sweets</h3><p class="msub">Traditional Indian mithai</p><span class="mlink">View items →</span></div>
+    </a>
+    <a href="#burgers" class="mcard">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80" alt="Burgers">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 06</p><h3 class="mtitle">Burgers</h3><p class="msub">Bakery-style hot bites</p><span class="mlink">View items →</span></div>
+    </a>
+    <a href="#pastries" class="mcard">
+      <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=800&q=80" alt="Pastries">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 07</p><h3 class="mtitle">Pastries</h3><p class="msub">Single-serve happiness</p><span class="mlink">View items →</span></div>
+    </a>
+    <a href="#dryfruits" class="mcard">
+      <img src="https://images.unsplash.com/photo-1616684000067-36952fde56ec?w=800&q=80" alt="Dry Fruits">
+      <div class="mov"></div>
+      <div class="mbody"><p class="mcat">Category 08</p><h3 class="mtitle">Dry Fruits</h3><p class="msub">Premium, hand-picked</p><span class="mlink">View items →</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- FULL MENU -->
+<section class="isec">
+  <span class="sl">Every bite, lovingly baked.</span>
+  <h2 class="st">Our Full Menu</h2>
+  <p class="ss">Prices range from <strong style="color:var(--gold)">₹1 to ₹200</strong>. For custom orders message us on WhatsApp.</p>
+
+  <h3 class="sh2" id="cakes">Birthday Cakes</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Classic Vanilla Sponge</p><p class="idesc">Soft vanilla layers with whipped buttercream.</p></div><div class="iright"><span class="iprice">₹450/500g</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Choco Truffle Special</p><p class="idesc">Rich dark cocoa, chocolate ganache drip.</p></div><div class="iright"><span class="iprice">₹550/500g</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Black Forest Delight</p><p class="idesc">Cherries, kirsch syrup, fresh cream.</p></div><div class="iright"><span class="iprice">₹520/500g</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Custom Photo Cake</p><p class="idesc">Edible printed photo on your choice of flavour.</p></div><div class="iright"><span class="iprice">From ₹650</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <h3 class="sh2" id="cold-cakes">Cold Cakes</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Chilled Chocolate Mousse Cake</p><p class="idesc">Silky mousse on cocoa sponge.</p></div><div class="iright"><span class="iprice">₹120/slice</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Strawberry Cream Gateau</p><p class="idesc">Fresh cream, strawberry compote.</p></div><div class="iright"><span class="iprice">₹110/slice</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Blueberry Cheesecake</p><p class="idesc">Creamy cheesecake on biscuit base.</p></div><div class="iright"><span class="iprice">₹140/slice</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <h3 class="sh2" id="biscuits">Biscuits</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Chocolate Kaju Biscuit</p><p class="idesc">Rich chocolate with crunchy cashew bits.</p></div><div class="iright"><span class="iprice">₹280/kg</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">White Kaju Biscuit</p><p class="idesc">Buttery white biscuit with whole cashews.</p></div><div class="iright"><span class="iprice">₹280/kg</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Jeera Salt Biscuit</p><p class="idesc">Light, savoury cumin classic.</p></div><div class="iright"><span class="iprice">₹180/kg</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Ajwain Crackers</p><p class="idesc">Crispy, herbed, tea-time perfect.</p></div><div class="iright"><span class="iprice">₹180/kg</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <h3 class="sh2" id="sweets">Sweets</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Kaju Katli</p><p class="idesc">Silver-leafed cashew diamonds.</p></div><div class="iright"><span class="iprice">₹40/piece</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Soan Papdi</p><p class="idesc">Flaky, melt-in-mouth sweetness.</p></div><div class="iright"><span class="iprice">₹60/250g</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Motichoor Laddoo</p><p class="idesc">Tiny boondi pearls in saffron syrup.</p></div><div class="iright"><span class="iprice">₹25/piece</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Mysore Pak</p><p class="idesc">Ghee-rich southern classic.</p></div><div class="iright"><span class="iprice">₹50/piece</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <h3 class="sh2" id="burgers">Burgers</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Veg Crunch Burger</p><p class="idesc">Crispy patty, fresh veggies, signature sauce.</p></div><div class="iright"><span class="iprice">₹70</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Paneer Tikka Burger</p><p class="idesc">Smoky paneer, mint-yogurt, soft buns.</p></div><div class="iright"><span class="iprice">₹90</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Cheese Loaded Burger</p><p class="idesc">Double cheese, caramelised onions.</p></div><div class="iright"><span class="iprice">₹110</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <h3 class="sh2" id="pastries">Pastries</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Chocolate Pastry</p><p class="idesc">Layered cocoa sponge &amp; ganache.</p></div><div class="iright"><span class="iprice">₹45</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Pineapple Pastry</p><p class="idesc">Light vanilla cream, pineapple bits.</p></div><div class="iright"><span class="iprice">₹40</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Black Forest Pastry</p><p class="idesc">Cherries, cream and chocolate shavings.</p></div><div class="iright"><span class="iprice">₹50</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Strawberry Pastry</p><p class="idesc">Fresh cream, strawberry crown.</p></div><div class="iright"><span class="iprice">₹50</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <h3 class="sh2" id="dryfruits">Dry Fruits</h3>
+  <div class="ilist">
+    <div class="irow"><div><p class="iname">Seedless Raisins</p><p class="idesc">Soft, golden, sun-dried.</p></div><div class="iright"><span class="iprice">₹90/250g</span><span class="iord">ORDER →</span></div></div>
+    <div class="irow"><div><p class="iname">Mixed Dry Fruits Box</p><p class="idesc">Curated festive gifting box.</p></div><div class="iright"><span class="iprice">₹200/box</span><span class="iord">ORDER →</span></div></div>
+  </div>
+
+  <div class="cban">
+    <span class="cban-l">Custom Orders Welcome</span>
+    <h3 class="cban-t">Need a special birthday cake<br>or a festive sweet box?</h3>
+    <a href="https://wa.me/919876543210" class="cban-b" target="_blank">Talk to us on WhatsApp</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="asec" id="about">
+  <span class="sl">About Us</span>
+  <h2 class="st" style="color:white">A neighbourhood bakery where butter, sugar &amp; soul meet.</h2>
+  <img class="aimg" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80" alt="Baker at work">
+  <p class="astory">Tucked along Chilka Nagar Main Road in Uppal, Kushi Universe Bakers and Cakes was born from a simple belief — that fresh bakes, made with patience and clean ingredients, can turn an ordinary day into a celebration. Every cake we ice, every biscuit we fold, every burger we grill is built around one promise: <strong>flavour you can feel.</strong></p>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="wsec">
+  <span class="sl">Why Choose Us</span>
+  <h2 class="st">Baked with more than ingredients.</h2>
+  <div class="wgrid">
+    <div class="wcard"><div class="wicon">🌾</div><h3 class="wt">Fresh Daily Bakes</h3><p class="wtext">Every cake, biscuit, and pastry baked the same morning. No day-old shortcuts — ever.</p></div>
+    <div class="wcard"><div class="wicon">👨‍🍳</div><h3 class="wt">Master Bakers</h3><p class="wtext">Years of experience behind every fold, drizzle and crumb. Craft you can taste.</p></div>
+    <div class="wcard"><div class="wicon">🎁</div><h3 class="wt">Custom Birthday Cakes</h3><p class="wtext">Photo cakes, themed designs, last-minute orders — we make your celebrations sweeter.</p></div>
+    <div class="wcard"><div class="wicon">🍪</div><h3 class="wt">Signature Kaju Biscuits</h3><p class="wtext">Our Chocolate &amp; White Kaju biscuits are a neighbourhood-favourite — and yes, addictive.</p></div>
+    <div class="wcard dk"><div class="wicon">✨</div><h3 class="wt">Hand-crafted</h3><p class="wtext">Small-batch baking, never mass produced.</p></div>
+    <div class="wcard dk"><div class="wicon">❤️</div><h3 class="wt">Made with Love</h3><p class="wtext">Family recipes refined over the years.</p></div>
+    <div class="wcard dk"><div class="wicon">🕐</div><h3 class="wt">Fresh Daily</h3><p class="wtext">Ovens fire at sunrise — every single day.</p></div>
+    <div class="wcard"><div class="wicon">₹</div><h3 class="wt">Honest Pricing</h3><p class="wtext">From ₹1 sweets to ₹200 indulgences — premium quality without the premium attitude.</p></div>
+    <div class="wcard"><div class="wicon">✅</div><h3 class="wt">Trusted by Uppal</h3><p class="wtext">Hundreds of regulars, 4.0★ rated, and a queue of birthdays we get to be part of.</p></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="rsec">
+  <span class="sl">Customer Love</span>
+  <h2 class="st" style="color:white">Sweet words from sweeter people.</h2>
+  <div class="rbox">
+    <div class="rnum">4.0</div>
+    <div><span class="rstars">★★★★☆</span><p class="rsub">Based on 58 reviews</p></div>
+  </div>
+  <div class="rgrid">
+    <div class="rcard ft"><p class="rq">❝❞</p><p class="rtext">The Chocolate Kaju biscuits are unreal. Crunchy, fresh and so addictive. My family finishes a kg in two days!</p><div class="rfooter"><div><p class="rname">Anitha R.</p><p class="rrole">Local Foodie</p></div><span class="rstars2">★★★★★</span></div></div>
+    <div class="rcard"><p class="rq">❝❞</p><p class="rtext">Got a custom birthday cake for my daughter — beautifully decorated and the sponge was so soft. Will be back!</p><div class="rfooter"><div><p class="rname">Karthik S.</p><p class="rrole">Verified Customer</p></div><span class="rstars2">★★★★☆</span></div></div>
+    <div class="rcard"><p class="rq">❝❞</p><p class="rtext">Their burgers are a hidden gem. Hot, crispy, and the bun feels freshly baked. Cosy little spot in Uppal.</p><div class="rfooter"><div><p class="rname">Pooja M.</p><p class="rrole">Regular Visitor</p></div><span class="rstars2">★★★★☆</span></div></div>
+    <div class="rcard"><p class="rq">❝❞</p><p class="rtext">Cakes are very tasty and every snack is very good taste. Nice burgers too! Good service.</p><div class="rfooter"><div><p class="rname">Abhilash M.</p><p class="rrole">Verified Customer</p></div><span class="rstars2">★★★★★</span></div></div>
+  </div>
+</section>
+
+<!-- CONTACT / VISIT -->
+<section class="csec" id="contact">
+  <span class="sl">Visit Us</span>
+  <h2 class="st">Find your way to the<br>warm side of Uppal.</h2>
+  <div class="cilist">
+    <div class="ciitem"><div class="ciiw">📍</div><div><p class="cil">Our Bakery</p><p class="civ">H.No. 20, 28/267, Chilka Nagar Main Rd, Uppal, Hyderabad 500039</p></div></div>
+    <div class="ciitem"><div class="ciiw">🕐</div><div><p class="cil">Open Hours</p><p class="civ">9 AM – 11 PM (Daily) · Price range: ₹1 – ₹200</p></div></div>
+    <div class="ciitem"><div class="ciiw">📞</div><div><p class="cil">Call us</p><p class="civ">+91 98765 43210</p></div></div>
+    <div class="ciitem"><div class="ciiw">✉️</div><div><p class="cil">Email</p><p class="civ">hello@kushiuniversebakers.com</p></div></div>
+    <div class="ciitem"><div class="ciiw">📷</div><div><p class="cil">Instagram</p><p class="civ">@kushiuniversebakers</p></div></div>
+  </div>
+  <div class="cbtns">
+    <a href="https://wa.me/919876543210" class="bwa" target="_blank">💬 Order via WhatsApp</a>
+    <a href="https://maps.google.com/?q=Kushi+Universe+Bakers+Uppal+Hyderabad" class="bgm" target="_blank">🗺 Open in Google Maps</a>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="fsec">
+  <span class="sl">Say Hello</span>
+  <h2 class="st">Got a craving or a celebration?<br>Let's plan something delicious.</h2>
+  <div class="cform">
+    <div class="fg"><label class="flbl">Your Name</label><input id="inp-name" type="text" class="finp" placeholder="Your full name"></div>
+    <div class="fg"><label class="flbl">Email</label><input id="inp-email" type="email" class="finp" placeholder="your@email.com"></div>
+    <div class="fg"><label class="flbl">Phone (Optional)</label><input id="inp-phone" type="tel" class="finp" placeholder="+91 98765 43210"></div>
+    <div class="fg"><label class="flbl">Subject</label><input id="inp-subject" type="text" class="finp" placeholder="Custom cake, bulk order, etc."></div>
+    <div class="fg"><label class="flbl">Your Message</label><textarea id="inp-message" class="finp" placeholder="Tell us about your order, custom cake, or anything sweet..."></textarea></div>
+    <button id="submit-btn" class="fbtn" onclick="sendMessage()">Send message ✈</button>
+    <div id="form-msg" class="form-msg"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ftop">
+    <div>
+      <div class="flogo"><div class="fcirc">K</div><span class="fbrand">Kushi <span>Universe</span></span></div>
+      <p class="fdesc">Fresh-baked happiness in Uppal, Hyderabad. Cakes, biscuits, sweets, burgers, pastries &amp; dry fruits — handcrafted every single day.</p>
+      <a href="https://wa.me/919876543210" class="fwa" target="_blank">💬 Chat on WhatsApp</a>
+    </div>
+    <div>
+      <p class="fcl">Explore</p>
+      <ul class="flinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="fcl">Reach Out</p>
+      <div class="fci">
+        <div class="fci-item">📍 H.No. 20, 28/267, Chilka Nagar Main Rd, Uppal, Hyderabad 500039</div>
+        <div class="fci-item">📞 +91 98765 43210</div>
+        <div class="fci-item">✉️ hello@kushiuniversebakers.com</div>
+        <div class="fci-item">📷 @kushiuniversebakers</div>
+      </div>
+    </div>
+  </div>
+  <hr class="fd">
+  <p class="fbot">© 2026 Kushi Universe Bakers and Cakes. <strong>Crafted with butter &amp; love.</strong><br>Hours: 9 AM – 11 PM · Open every day</p>
+</footer>
+
+<script>
+const SUPABASE_URL = 'https://ppfjzyqmelqglrxhiiak.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_HuwkrRrTSav811koIdanrQ_jJ-j17dh';
+
+async function sendMessage() {
+  const btn = document.getElementById('submit-btn');
+  const msgEl = document.getElementById('form-msg');
+
+  const name = document.getElementById('inp-name').value.trim();
+  const email = document.getElementById('inp-email').value.trim();
+  const phone = document.getElementById('inp-phone').value.trim();
+  const subject = document.getElementById('inp-subject').value.trim();
+  const message = document.getElementById('inp-message').value.trim();
+
+  msgEl.className = 'form-msg';
+  msgEl.style.display = 'none';
+
+  if (!name || !email || !message) {
+    msgEl.textContent = 'Please fill in your name, email, and message.';
+    msgEl.className = 'form-msg error';
+    msgEl.style.display = 'block';
+    return;
+  }
+
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) {
+    msgEl.textContent = 'Please enter a valid email address.';
+    msgEl.className = 'form-msg error';
+    msgEl.style.display = 'block';
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+
+  try {
+    const payload = { name, email, message };
+    if (phone) payload.phone = phone;
+    if (subject) payload.subject = subject;
+
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/contact_messages`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'apikey': SUPABASE_PUBLISHABLE_KEY,
+        'Authorization': `Bearer ${SUPABASE_PUBLISHABLE_KEY}`,
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify(payload)
+    });
+
+    if (!res.ok) {
+      const errText = await res.text();
+      let errMsg = 'Something went wrong. Please try again.';
+      try {
+        const errJson = JSON.parse(errText);
+        if (errJson.message) errMsg = errJson.message;
+        else if (errJson.hint) errMsg = errJson.hint;
+      } catch (_) {}
+      throw new Error(errMsg);
+    }
+
+    document.getElementById('inp-name').value = '';
+    document.getElementById('inp-email').value = '';
+    document.getElementById('inp-phone').value = '';
+    document.getElementById('inp-subject').value = '';
+    document.getElementById('inp-message').value = '';
+
+    msgEl.textContent = '✅ Message sent! We will get back to you on WhatsApp shortly.';
+    msgEl.className = 'form-msg success';
+    msgEl.style.display = 'block';
+    btn.textContent = 'Send message ✈';
+    btn.disabled = false;
+
+    fetch('/api/notify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, phoneNum: phone, subject, message })
+    }).catch(() => {});
+
+  } catch (err) {
+    console.error('sendMessage error:', err);
+    msgEl.textContent = err.message || 'Something went wrong. Please try WhatsApp instead.';
+    msgEl.className = 'form-msg error';
+    msgEl.style.display = 'block';
+    btn.textContent = 'Send message ✈';
+    btn.disabled = false;
+  }
+}
+</script>
+
+</body>
+</html>
